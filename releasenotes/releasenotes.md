@@ -1,7 +1,7 @@
 # Release notes CVGG
 
 # Release 1.43 (IMG3.1) en 2.00 (IMG4.0)
-- **Productieomgeving 1.43:** 
+- **Productieomgeving 1.43:** 18 november 2026 
 - **Proefomgeving 2.0:** 16 november 2026
 
 In deze release is IMGeluid 4.0 geïmplementeerd, zijn nieuwe validatieregels voor de richtlijn omgevingslawaai toegevoegd, en zijn enkele bugs opgelost. 
